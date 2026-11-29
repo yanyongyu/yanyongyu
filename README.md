@@ -36,49 +36,49 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Python                   12 hrs 11 mins      ██████████████████░░░░░░░   71.12 % 
-Bash                     1 hr 22 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.98 % 
-Other                    1 hr 19 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.70 % 
-JSON                     39 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.80 % 
-YAML                     26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.60 % 
+Python                   12 hrs 11 mins      ██████████████████░░░░░░░   71.71 % 
+Bash                     1 hr 21 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.00 % 
+Other                    1 hr 11 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.99 % 
+JSON                     39 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.83 % 
+YAML                     26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.62 % 
 
 🔥 Editors: 
-VS Code                  15 hrs 14 mins      ██████████████████████░░░   88.93 % 
-Chrome                   59 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.82 % 
-Copilot CLI              50 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.89 % 
+VS Code                  15 hrs 7 mins       ██████████████████████░░░   88.92 % 
+Chrome                   59 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.79 % 
+Copilot CLI              50 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.93 % 
 Copilot                  3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.37 % 
 
 🐱‍💻 Projects: 
-PRIVATE PROJECT          16 hrs 9 mins       ████████████████████████░   94.25 % 
-openai-python            27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.64 % 
-nonebot2                 16 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.62 % 
-nonebot-plugin-ccb       13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.36 % 
+PRIVATE PROJECT          16 hrs 1 min        ████████████████████████░   94.25 % 
+openai-python            27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.67 % 
+nonebot2                 16 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.64 % 
+nonebot-plugin-ccb       13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.37 % 
 nonebot-plugin-yrr-fortun0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
 
 💻 Operating System: 
-Linux                    16 hrs 8 mins       ████████████████████████░   94.16 % 
-Mac                      1 hr                █░░░░░░░░░░░░░░░░░░░░░░░░   05.84 % 
+Linux                    16 hrs              ████████████████████████░   94.19 % 
+Mac                      59 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.81 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 11 hrs 43 mins (68.38%)
+⏱ AI Coding Time: 11 hrs 35 mins (68.2%)
 
 ✍️ 2,381 lines written by AI, 121 lines written by hand (95.16% AI-written)
 
-🔤 17,957,346 Input Tokens, 1,410,284 Output Tokens
+🔤 17,809,622 Input Tokens, 1,396,724 Output Tokens
 
-💵 $799.25 Estimated AI Cost This Week
+💵 $791.07 Estimated AI Cost This Week
 
-🧠 39 AI Sessions, 129 AI Prompts
+🧠 38 AI Sessions, 126 AI Prompts
 
 Ep                       2,438 lines         █████████████████████████   99.75 % 
 GPT                      6 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.25 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 95.16% of written lines came from AI
-📚 Verbose Prompter — average 3,803 characters per prompt
+📚 Verbose Prompter — average 3,754 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
 🚀 High AI Trust — 14.31% of changed lines were hand-edited
 ```
@@ -96,5 +96,5 @@ Jupyter Notebook         1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 28/11/2026 05:37:03 UTC
+ Last Updated on 29/11/2026 04:43:38 UTC
 <!--END_SECTION:waka-->
