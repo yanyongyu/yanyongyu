@@ -26,9 +26,9 @@
 ![](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=MongoDB&logoColor=fff)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C547%20hrs%2022%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C550%20hrs%2043%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-134%20hrs%2018%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-136%20hrs%2014%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -36,51 +36,48 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Python                   13 hrs 31 mins      ██████████████████░░░░░░░   72.53 % 
-Bash                     1 hr 29 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.99 % 
-Other                    1 hr 11 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.37 % 
-JSON                     39 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.49 % 
-YAML                     37 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.37 % 
+Python                   14 hrs 1 min        ██████████████████░░░░░░░   73.74 % 
+Bash                     2 hrs               ███░░░░░░░░░░░░░░░░░░░░░░   10.57 % 
+Other                    1 hr 13 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.40 % 
+YAML                     41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.66 % 
+Markdown                 29 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.57 % 
 
 🔥 Editors: 
-VS Code                  16 hrs 45 mins      ██████████████████████░░░   89.89 % 
-Chrome                   59 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.28 % 
-Copilot CLI              50 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.49 % 
-Copilot                  3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.34 % 
+VS Code                  17 hrs 34 mins      ███████████████████████░░   92.42 % 
+Chrome                   1 hr 26 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.58 % 
 
 🐱‍💻 Projects: 
-PRIVATE PROJECT          17 hrs 40 mins      ████████████████████████░   94.76 % 
-openai-python            27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.43 % 
-nonebot2                 16 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.49 % 
-nonebot-plugin-ccb       13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.25 % 
+PRIVATE PROJECT          17 hrs 37 mins      ███████████████████████░░   92.69 % 
+nonebot2                 40 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.51 % 
+openai-python            27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.38 % 
+nonebot-plugin-ccb       13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.22 % 
 nonebot-plugin-yrr-fortun0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 % 
 
 💻 Operating System: 
-Linux                    17 hrs 39 mins      ████████████████████████░   94.70 % 
-Mac                      59 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.30 % 
+Linux                    17 hrs 34 mins      ███████████████████████░░   92.42 % 
+Mac                      1 hr 26 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.58 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 12 hrs 51 mins (68.99%)
+⏱ AI Coding Time: 12 hrs 34 mins (66.11%)
 
-✍️ 3,087 lines written by AI, 123 lines written by hand (96.17% AI-written)
+✍️ 3,608 lines written by AI, 190 lines written by hand (95.0% AI-written)
 
-🔤 19,078,100 Input Tokens, 1,492,775 Output Tokens
+🔤 19,790,522 Input Tokens, 1,349,893 Output Tokens
 
-💵 $857.55 Estimated AI Cost This Week
+💵 $896.84 Estimated AI Cost This Week
 
-🧠 39 AI Sessions, 136 AI Prompts
+🧠 35 AI Sessions, 136 AI Prompts
 
-Ep                       3,162 lines         █████████████████████████   99.81 % 
-GPT                      6 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.19 % 
+Ep                       3,705 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 96.17% of written lines came from AI
-📚 Verbose Prompter — average 3,609 characters per prompt
-🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 11.48% of changed lines were hand-edited
+🤖 AI-Driven — 95.0% of written lines came from AI
+📚 Verbose Prompter — average 3,381 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
+🚀 High AI Trust — 11.43% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -96,5 +93,5 @@ Jupyter Notebook         1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 30/11/2026 05:17:30 UTC
+ Last Updated on 01/12/2026 13:11:30 UTC
 <!--END_SECTION:waka-->
