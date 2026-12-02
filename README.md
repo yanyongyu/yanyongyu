@@ -26,9 +26,9 @@
 ![](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=MongoDB&logoColor=fff)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C550%20hrs%2043%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C557%20hrs%2031%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-136%20hrs%2014%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-139%20hrs%2054%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -36,48 +36,48 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Python                   14 hrs 1 min        ██████████████████░░░░░░░   73.74 % 
-Bash                     2 hrs               ███░░░░░░░░░░░░░░░░░░░░░░   10.57 % 
-Other                    1 hr 13 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.40 % 
-YAML                     41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.66 % 
-Markdown                 29 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.57 % 
+Python                   12 hrs 43 mins      █████████████████░░░░░░░░   66.90 % 
+Bash                     3 hrs 4 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.15 % 
+YAML                     1 hr 8 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   06.02 % 
+TOML                     45 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.02 % 
+Other                    45 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.99 % 
 
 🔥 Editors: 
-VS Code                  17 hrs 34 mins      ███████████████████████░░   92.42 % 
-Chrome                   1 hr 26 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.58 % 
+VS Code                  17 hrs 5 mins       ██████████████████████░░░   89.77 % 
+Chrome                   1 hr 56 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.23 % 
 
 🐱‍💻 Projects: 
-PRIVATE PROJECT          17 hrs 37 mins      ███████████████████████░░   92.69 % 
-nonebot2                 40 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.51 % 
+PRIVATE PROJECT          16 hrs 52 mins      ██████████████████████░░░   88.71 % 
+nonebot2                 1 hr 8 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   05.97 % 
+githubkit                28 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.51 % 
 openai-python            27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.38 % 
-nonebot-plugin-ccb       13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.22 % 
-nonebot-plugin-yrr-fortun0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 % 
+nonebot-plugin-weather-fi1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.09 % 
 
 💻 Operating System: 
-Linux                    17 hrs 34 mins      ███████████████████████░░   92.42 % 
-Mac                      1 hr 26 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.58 % 
+Linux                    17 hrs 5 mins       ██████████████████████░░░   89.77 % 
+Mac                      1 hr 56 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.23 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 12 hrs 34 mins (66.11%)
+⏱ AI Coding Time: 10 hrs 25 mins (54.76%)
 
-✍️ 3,608 lines written by AI, 190 lines written by hand (95.0% AI-written)
+✍️ 3,078 lines written by AI, 196 lines written by hand (94.01% AI-written)
 
-🔤 19,790,522 Input Tokens, 1,349,893 Output Tokens
+🔤 19,713,920 Input Tokens, 1,319,579 Output Tokens
 
-💵 $896.84 Estimated AI Cost This Week
+💵 $876.51 Estimated AI Cost This Week
 
-🧠 35 AI Sessions, 136 AI Prompts
+🧠 29 AI Sessions, 127 AI Prompts
 
-Ep                       3,705 lines         █████████████████████████   100.00 % 
+Ep                       3,275 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 95.0% of written lines came from AI
-📚 Verbose Prompter — average 3,381 characters per prompt
+🤖 AI-Driven — 94.01% of written lines came from AI
+📚 Verbose Prompter — average 3,702 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 11.43% of changed lines were hand-edited
+🚀 High AI Trust — 6.43% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -93,5 +93,5 @@ Jupyter Notebook         1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 01/12/2026 13:11:30 UTC
+ Last Updated on 02/12/2026 19:18:05 UTC
 <!--END_SECTION:waka-->
