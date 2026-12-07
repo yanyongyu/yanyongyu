@@ -26,7 +26,7 @@
 ![](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=MongoDB&logoColor=fff)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C566%20hrs-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C566%20hrs%2012%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-144%20hrs%2038%20mins-blue?style=flat)
 
@@ -36,49 +36,49 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Python                   13 hrs 58 mins      ████████████████░░░░░░░░░   62.01 % 
-Bash                     4 hrs 3 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.99 % 
-Other                    1 hr 42 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.58 % 
-YAML                     1 hr 1 min          █░░░░░░░░░░░░░░░░░░░░░░░░   04.53 % 
-TOML                     48 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.61 % 
+Python                   12 hrs 38 mins      ███████████████░░░░░░░░░░   60.23 % 
+Bash                     3 hrs 48 mins       █████░░░░░░░░░░░░░░░░░░░░   18.13 % 
+Other                    1 hr 43 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.23 % 
+YAML                     1 hr 2 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.94 % 
+TOML                     48 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.88 % 
 
 🔥 Editors: 
-VS Code                  19 hrs 49 mins      ██████████████████████░░░   87.98 % 
-Chrome                   2 hrs 42 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.02 % 
+VS Code                  18 hrs 3 mins       ██████████████████████░░░   86.06 % 
+Chrome                   2 hrs 55 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.94 % 
 
 🐱‍💻 Projects: 
-PRIVATE PROJECT          19 hrs 38 mins      ██████████████████████░░░   87.14 % 
-plugin-sentry            55 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.11 % 
-nonebot2                 55 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.11 % 
-githubkit                28 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.12 % 
-adapter-qq               15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.18 % 
+PRIVATE PROJECT          17 hrs 52 mins      █████████████████████░░░░   85.18 % 
+plugin-sentry            1 hr                █░░░░░░░░░░░░░░░░░░░░░░░░   04.83 % 
+nonebot2                 59 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.73 % 
+githubkit                28 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.27 % 
+adapter-qq               19 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.55 % 
 
 💻 Operating System: 
-Linux                    19 hrs 6 mins       █████████████████████░░░░   84.77 % 
-Mac                      3 hrs 25 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.23 % 
+Linux                    17 hrs 20 mins      █████████████████████░░░░   82.61 % 
+Mac                      3 hrs 38 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.39 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 12 hrs 21 mins (54.82%)
+⏱ AI Coding Time: 11 hrs 1 min (52.53%)
 
-✍️ 4,745 lines written by AI, 334 lines written by hand (93.42% AI-written)
+✍️ 4,039 lines written by AI, 332 lines written by hand (92.4% AI-written)
 
-🔤 14,836,539 Input Tokens, 950,416 Output Tokens
+🔤 13,417,363 Input Tokens, 847,718 Output Tokens
 
-💵 $643.07 Estimated AI Cost This Week
+💵 $569.50 Estimated AI Cost This Week
 
-🧠 33 AI Sessions, 154 AI Prompts
+🧠 31 AI Sessions, 142 AI Prompts
 
-Ep                       3,668 lines         ███████████████████░░░░░░   74.61 % 
-Gemini                   1,248 lines         ██████░░░░░░░░░░░░░░░░░░░   25.39 % 
+Ep                       2,944 lines         ██████████████████░░░░░░░   70.23 % 
+Gemini                   1,248 lines         ███████░░░░░░░░░░░░░░░░░░   29.77 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 93.42% of written lines came from AI
-📚 Verbose Prompter — average 3,320 characters per prompt
+🤖 AI-Driven — 92.4% of written lines came from AI
+📚 Verbose Prompter — average 3,474 characters per prompt
 🔁 Iterative Prompter — average 5 prompts per session
-🚀 High AI Trust — 6.49% of changed lines were hand-edited
+🚀 High AI Trust — 7.46% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -94,5 +94,5 @@ Jupyter Notebook         1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 06/12/2026 04:57:08 UTC
+ Last Updated on 07/12/2026 05:20:35 UTC
 <!--END_SECTION:waka-->
