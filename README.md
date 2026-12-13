@@ -26,7 +26,7 @@
 ![](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=MongoDB&logoColor=fff)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C575%20hrs%2048%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C576%20hrs%2046%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-145%20hrs%2022%20mins-blue?style=flat)
 
@@ -36,49 +36,48 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Python                   5 hrs 54 mins       ████████████░░░░░░░░░░░░░   48.46 % 
-Bash                     3 hrs 49 mins       ████████░░░░░░░░░░░░░░░░░   31.30 % 
-Other                    41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.69 % 
-YAML                     38 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.32 % 
-TOML                     25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.52 % 
+Python                   5 hrs 31 mins       ████████████░░░░░░░░░░░░░   48.79 % 
+Bash                     3 hrs 46 mins       ████████░░░░░░░░░░░░░░░░░   33.34 % 
+YAML                     36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.30 % 
+Other                    34 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.03 % 
+TOML                     33 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.99 % 
 
 🔥 Editors: 
-VS Code                  10 hrs 25 mins      █████████████████████░░░░   85.44 % 
-Chrome                   1 hr 46 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.56 % 
+VS Code                  9 hrs 18 mins       █████████████████████░░░░   82.18 % 
+Chrome                   2 hrs 1 min         ████░░░░░░░░░░░░░░░░░░░░░   17.82 % 
 
 🐱‍💻 Projects: 
-PRIVATE PROJECT          10 hrs 29 mins      █████████████████████░░░░   85.92 % 
-nonebot2                 41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.63 % 
-codex                    17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.38 % 
-harbor                   10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.42 % 
-plugin-sentry            5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.71 % 
+PRIVATE PROJECT          9 hrs 12 mins       ████████████████████░░░░░   81.16 % 
+nonebot2                 39 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.87 % 
+githubkit                25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.68 % 
+codex                    17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.56 % 
+harbor                   10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.53 % 
 
 💻 Operating System: 
-Linux                    9 hrs 42 mins       ████████████████████░░░░░   79.51 % 
-Mac                      2 hrs 30 mins       █████░░░░░░░░░░░░░░░░░░░░   20.49 % 
+Linux                    9 hrs 18 mins       █████████████████████░░░░   82.18 % 
+Mac                      2 hrs 1 min         ████░░░░░░░░░░░░░░░░░░░░░   17.82 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 26 mins (11.87%)
+⏱ AI Coding Time: 43 mins (6.39%)
 
-✍️ 1,246 lines written by AI, 14 lines written by hand (98.89% AI-written)
+✍️ 0 lines written by AI, 11 lines written by hand (0.0% AI-written)
 
 🔤 597,732 Input Tokens, 47,204 Output Tokens
 
 💵 $44.07 Estimated AI Cost This Week
 
-🧠 5 AI Sessions, 17 AI Prompts
+🧠 3 AI Sessions, 10 AI Prompts
 
-Gemini                   1,248 lines         █████████████████████████   100.00 % 
 Ep                       0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 98.89% of written lines came from AI
-📚 Verbose Prompter — average 3,323 characters per prompt
+🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
+📚 Verbose Prompter — average 5,618 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
-🔍 Hands-On Reviewer — 58.4% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -94,5 +93,5 @@ Jupyter Notebook         1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 12/12/2026 13:01:44 UTC
+ Last Updated on 13/12/2026 10:54:27 UTC
 <!--END_SECTION:waka-->
