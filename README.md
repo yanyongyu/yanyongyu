@@ -26,7 +26,7 @@
 ![](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=MongoDB&logoColor=fff)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C577%20hrs%2016%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C577%20hrs%2055%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-145%20hrs%2022%20mins-blue?style=flat)
 
@@ -36,47 +36,47 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Python                   5 hrs 31 mins       ████████████░░░░░░░░░░░░░   47.51 % 
-Bash                     3 hrs 52 mins       ████████░░░░░░░░░░░░░░░░░   33.35 % 
-TOML                     57 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.24 % 
-Other                    34 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.97 % 
-YAML                     24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.46 % 
+Python                   4 hrs 17 mins       ███████████░░░░░░░░░░░░░░   43.15 % 
+Bash                     3 hrs 51 mins       ██████████░░░░░░░░░░░░░░░   38.75 % 
+TOML                     48 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.11 % 
+Other                    21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.58 % 
+YAML                     20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.52 % 
 
 🔥 Editors: 
-VS Code                  9 hrs 21 mins       ████████████████████░░░░░   80.38 % 
-Chrome                   2 hrs 17 mins       █████░░░░░░░░░░░░░░░░░░░░   19.62 % 
+VS Code                  7 hrs 39 mins       ███████████████████░░░░░░   77.02 % 
+Chrome                   2 hrs 17 mins       ██████░░░░░░░░░░░░░░░░░░░   22.98 % 
 
 🐱‍💻 Projects: 
-PRIVATE PROJECT          9 hrs 12 mins       ████████████████████░░░░░   79.10 % 
-githubkit                43 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.18 % 
-nonebot2                 36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.24 % 
-codex                    17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.49 % 
-harbor                   10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.49 % 
+PRIVATE PROJECT          7 hrs 30 mins       ███████████████████░░░░░░   75.52 % 
+githubkit                43 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.24 % 
+nonebot2                 36 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.14 % 
+codex                    17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.92 % 
+harbor                   10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.75 % 
 
 💻 Operating System: 
-Linux                    9 hrs 21 mins       ████████████████████░░░░░   80.38 % 
-Mac                      2 hrs 17 mins       █████░░░░░░░░░░░░░░░░░░░░   19.62 % 
+Linux                    7 hrs 39 mins       ███████████████████░░░░░░   77.02 % 
+Mac                      2 hrs 17 mins       ██████░░░░░░░░░░░░░░░░░░░   22.98 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 43 mins (6.22%)
+⏱ AI Coding Time: 29 mins (4.99%)
 
-✍️ 0 lines written by AI, 11 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 8 lines written by hand (0.0% AI-written)
 
-🔤 597,732 Input Tokens, 47,204 Output Tokens
+🔤 366,748 Input Tokens, 29,529 Output Tokens
 
-💵 $44.07 Estimated AI Cost This Week
+💵 $26.62 Estimated AI Cost This Week
 
-🧠 3 AI Sessions, 10 AI Prompts
+🧠 2 AI Sessions, 8 AI Prompts
 
 Ep                       0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📚 Verbose Prompter — average 5,618 characters per prompt
-🔁 Iterative Prompter — average 3 prompts per session
+📚 Verbose Prompter — average 4,785 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
@@ -93,5 +93,5 @@ Jupyter Notebook         1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 14/12/2026 11:40:23 UTC
+ Last Updated on 15/12/2026 17:43:39 UTC
 <!--END_SECTION:waka-->
