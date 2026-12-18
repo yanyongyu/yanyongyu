@@ -26,7 +26,7 @@
 ![](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=MongoDB&logoColor=fff)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C578%20hrs%2020%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C579%20hrs%207%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-145%20hrs%2022%20mins-blue?style=flat)
 
@@ -36,26 +36,26 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Bash                     2 hrs 32 mins       ███████████░░░░░░░░░░░░░░   44.72 % 
-Python                   2 hrs 14 mins       ██████████░░░░░░░░░░░░░░░   39.40 % 
-TOML                     35 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.40 % 
-JSON                     9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.70 % 
-Other                    8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.36 % 
+Bash                     2 hrs 8 mins        ████████████░░░░░░░░░░░░░   47.15 % 
+Python                   1 hr 32 mins        ████████░░░░░░░░░░░░░░░░░   33.83 % 
+TOML                     35 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.99 % 
+Other                    15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.67 % 
+YAML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.30 % 
 
 🔥 Editors: 
-VS Code                  4 hrs 12 mins       ███████████████████░░░░░░   74.17 % 
-Chrome                   1 hr 27 mins        ██████░░░░░░░░░░░░░░░░░░░   25.83 % 
+VS Code                  2 hrs 41 mins       ███████████████░░░░░░░░░░   59.44 % 
+Chrome                   1 hr 50 mins        ██████████░░░░░░░░░░░░░░░   40.56 % 
 
 🐱‍💻 Projects: 
-PRIVATE PROJECT          4 hrs 2 mins        ██████████████████░░░░░░░   71.41 % 
-githubkit                43 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.69 % 
-nonebot2                 26 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.70 % 
-action-githubkit         6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.98 % 
-bangc                    5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.53 % 
+PRIVATE PROJECT          2 hrs 40 mins       ███████████████░░░░░░░░░░   58.85 % 
+githubkit                43 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.09 % 
+nonebot2                 35 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.11 % 
+nonebot-plugin-lyric-rela10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.70 % 
+action-githubkit         6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.47 % 
 
 💻 Operating System: 
-Linux                    4 hrs 12 mins       ███████████████████░░░░░░   74.17 % 
-Mac                      1 hr 27 mins        ██████░░░░░░░░░░░░░░░░░░░   25.83 % 
+Linux                    2 hrs 41 mins       ███████████████░░░░░░░░░░   59.44 % 
+Mac                      1 hr 50 mins        ██████████░░░░░░░░░░░░░░░   40.56 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -77,5 +77,5 @@ Jupyter Notebook         1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 17/12/2026 03:58:08 UTC
+ Last Updated on 18/12/2026 03:18:57 UTC
 <!--END_SECTION:waka-->
