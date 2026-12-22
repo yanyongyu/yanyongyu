@@ -26,9 +26,9 @@
 ![](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=MongoDB&logoColor=fff)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C581%20hrs%2021%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C583%20hrs%207%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-145%20hrs%2036%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-147%20hrs%201%20min-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -36,32 +36,48 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Bash                     3 hrs 31 mins       ████████████████████░░░░░   81.30 % 
-Python                   30 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.58 % 
-Other                    14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.75 % 
-TOML                     3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.37 % 
+Bash                     4 hrs 47 mins       ████████████████████░░░░░   80.58 % 
+Other                    41 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.68 % 
+Python                   27 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.74 % 
 
 🔥 Editors: 
-Chrome                   2 hrs 14 mins       █████████████░░░░░░░░░░░░   51.79 % 
-VS Code                  1 hr 51 mins        ███████████░░░░░░░░░░░░░░   42.68 % 
-Cursor                   14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.53 % 
+Chrome                   2 hrs 43 mins       ███████████░░░░░░░░░░░░░░   45.88 % 
+Cursor                   1 hr 36 mins        ███████░░░░░░░░░░░░░░░░░░   27.08 % 
+VS Code                  1 hr 31 mins        ██████░░░░░░░░░░░░░░░░░░░   25.80 % 
+Codex Vscode             4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.24 % 
 
 🐱‍💻 Projects: 
-PRIVATE PROJECT          2 hrs 14 mins       █████████████░░░░░░░░░░░░   51.73 % 
-nonebot2                 1 hr 4 mins         ██████░░░░░░░░░░░░░░░░░░░   24.78 % 
-cursor-agent-wakatime    18 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.28 % 
-adapter-onebot           14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.68 % 
-nonebot-plugin-lyric-rela10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.87 % 
+PRIVATE PROJECT          3 hrs 22 mins       ██████████████░░░░░░░░░░░   56.69 % 
+nonebot2                 1 hr 28 mins        ██████░░░░░░░░░░░░░░░░░░░   24.74 % 
+cursor-agent-wakatime    18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.32 % 
+adapter-onebot           14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.15 % 
+nonebot-plugin-lyric-rela10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.83 % 
 
 💻 Operating System: 
-Mac                      2 hrs 14 mins       █████████████░░░░░░░░░░░░   51.79 % 
-Linux                    2 hrs 5 mins        ████████████░░░░░░░░░░░░░   48.21 % 
+Linux                    3 hrs 8 mins        █████████████░░░░░░░░░░░░   52.88 % 
+Mac                      2 hrs 47 mins       ████████████░░░░░░░░░░░░░   47.12 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-No AI Coding Activity Tracked This Week
+⏱ AI Coding Time: 1 hr 40 mins (28.32%)
+
+✍️ 0 lines written by AI, 9 lines written by hand (0.0% AI-written)
+
+🔤 58,823 Input Tokens, 6,605 Output Tokens
+
+💵 $0.88 Estimated AI Cost This Week
+
+🧠 2 AI Sessions, 1 AI Prompts
+
+GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+
+🔎 AI Coding Insights:
+🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
+📝 Concise Prompter — average 351 characters per prompt
+🎯 One-Shot Prompter — average 0 prompts per session
+🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -77,5 +93,5 @@ Jupyter Notebook         1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 21/12/2026 03:15:09 UTC
+ Last Updated on 22/12/2026 04:55:54 UTC
 <!--END_SECTION:waka-->
