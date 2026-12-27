@@ -36,35 +36,35 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Bash                     4 hrs 40 mins       █████████░░░░░░░░░░░░░░░░   35.86 % 
-Python                   3 hrs 28 mins       ███████░░░░░░░░░░░░░░░░░░   26.73 % 
-TOML                     2 hrs 53 mins       ██████░░░░░░░░░░░░░░░░░░░   22.24 % 
-Other                    1 hr 15 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.60 % 
-YAML                     42 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.42 % 
+Bash                     3 hrs 59 mins       ████████░░░░░░░░░░░░░░░░░   32.45 % 
+Python                   3 hrs 28 mins       ███████░░░░░░░░░░░░░░░░░░   28.28 % 
+TOML                     2 hrs 53 mins       ██████░░░░░░░░░░░░░░░░░░░   23.52 % 
+Other                    1 hr 12 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.88 % 
+YAML                     42 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.73 % 
 
 🔥 Editors: 
-Cursor                   6 hrs 6 mins        ████████████░░░░░░░░░░░░░   46.89 % 
-Chrome                   4 hrs 20 mins       ████████░░░░░░░░░░░░░░░░░   33.34 % 
-VS Code                  2 hrs 24 mins       █████░░░░░░░░░░░░░░░░░░░░   18.47 % 
-Copilot CLI              7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.94 % 
-Codex Vscode             2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.36 % 
+Cursor                   6 hrs 6 mins        ████████████░░░░░░░░░░░░░   49.59 % 
+Chrome                   3 hrs 37 mins       ███████░░░░░░░░░░░░░░░░░░   29.50 % 
+VS Code                  2 hrs 24 mins       █████░░░░░░░░░░░░░░░░░░░░   19.54 % 
+Copilot CLI              7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.99 % 
+Codex Vscode             2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.38 % 
 
 🐱‍💻 Projects: 
-PRIVATE PROJECT          8 hrs 12 mins       ████████████████░░░░░░░░░   63.06 % 
-nonebot2                 2 hrs 44 mins       █████░░░░░░░░░░░░░░░░░░░░   21.03 % 
-githubkit                1 hr 8 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.74 % 
-adapter-onebot           27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.56 % 
-adapter-github           8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.09 % 
+PRIVATE PROJECT          8 hrs 12 mins       █████████████████░░░░░░░░   66.69 % 
+nonebot2                 2 hrs 24 mins       █████░░░░░░░░░░░░░░░░░░░░   19.52 % 
+githubkit                1 hr 8 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   09.25 % 
+adapter-onebot           13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.84 % 
+adapter-github           8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.15 % 
 
 💻 Operating System: 
-Linux                    8 hrs 37 mins       █████████████████░░░░░░░░   66.30 % 
-Mac                      4 hrs 23 mins       ████████░░░░░░░░░░░░░░░░░   33.70 % 
+Linux                    8 hrs 37 mins       ██████████████████░░░░░░░   70.12 % 
+Mac                      3 hrs 40 mins       ███████░░░░░░░░░░░░░░░░░░   29.88 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 6 hrs 18 mins (48.5%)
+⏱ AI Coding Time: 6 hrs 18 mins (51.3%)
 
 ✍️ 12 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
@@ -87,15 +87,15 @@ GPT                      0 lines             ░░░░░░░░░░░�
 **I Mostly Code in Python** 
 
 ```text
-Python                   55 repos            █████████████████░░░░░░░░   67.90 % 
-Vue                      5 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.17 % 
-TypeScript               4 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.94 % 
-Shell                    3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.70 % 
-Jupyter Notebook         1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.23 % 
+Python                   55 repos            █████████████████░░░░░░░░   68.75 % 
+Vue                      5 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.25 % 
+TypeScript               4 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.00 % 
+Shell                    3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.75 % 
+Jupyter Notebook         1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.25 % 
 ```
 
 
 
 
- Last Updated on 26/12/2026 03:54:34 UTC
+ Last Updated on 27/12/2026 03:34:09 UTC
 <!--END_SECTION:waka-->
