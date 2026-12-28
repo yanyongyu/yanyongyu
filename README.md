@@ -36,35 +36,35 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Bash                     3 hrs 59 mins       ████████░░░░░░░░░░░░░░░░░   32.45 % 
-Python                   3 hrs 28 mins       ███████░░░░░░░░░░░░░░░░░░   28.28 % 
-TOML                     2 hrs 53 mins       ██████░░░░░░░░░░░░░░░░░░░   23.52 % 
-Other                    1 hr 12 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.88 % 
-YAML                     42 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.73 % 
+Bash                     3 hrs 42 mins       ████████░░░░░░░░░░░░░░░░░   31.02 % 
+Python                   3 hrs 28 mins       ███████░░░░░░░░░░░░░░░░░░   29.09 % 
+TOML                     2 hrs 53 mins       ██████░░░░░░░░░░░░░░░░░░░   24.20 % 
+Other                    1 hr 9 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   09.63 % 
+YAML                     42 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.90 % 
 
 🔥 Editors: 
-Cursor                   6 hrs 6 mins        ████████████░░░░░░░░░░░░░   49.59 % 
-Chrome                   3 hrs 37 mins       ███████░░░░░░░░░░░░░░░░░░   29.50 % 
-VS Code                  2 hrs 24 mins       █████░░░░░░░░░░░░░░░░░░░░   19.54 % 
-Copilot CLI              7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.99 % 
-Codex Vscode             2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.38 % 
+Cursor                   6 hrs 6 mins        █████████████░░░░░░░░░░░░   51.02 % 
+Chrome                   3 hrs 17 mins       ███████░░░░░░░░░░░░░░░░░░   27.45 % 
+VS Code                  2 hrs 24 mins       █████░░░░░░░░░░░░░░░░░░░░   20.10 % 
+Copilot CLI              7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.02 % 
+Codex Vscode             2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.39 % 
 
 🐱‍💻 Projects: 
-PRIVATE PROJECT          8 hrs 12 mins       █████████████████░░░░░░░░   66.69 % 
-nonebot2                 2 hrs 24 mins       █████░░░░░░░░░░░░░░░░░░░░   19.52 % 
-githubkit                1 hr 8 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   09.25 % 
-adapter-onebot           13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.84 % 
-adapter-github           8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.15 % 
+PRIVATE PROJECT          8 hrs 12 mins       █████████████████░░░░░░░░   68.62 % 
+nonebot2                 2 hrs 3 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.19 % 
+githubkit                1 hr 8 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   09.51 % 
+adapter-onebot           13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.89 % 
+adapter-github           8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.18 % 
 
 💻 Operating System: 
-Linux                    8 hrs 37 mins       ██████████████████░░░░░░░   70.12 % 
-Mac                      3 hrs 40 mins       ███████░░░░░░░░░░░░░░░░░░   29.88 % 
+Linux                    8 hrs 37 mins       ██████████████████░░░░░░░   72.15 % 
+Mac                      3 hrs 19 mins       ███████░░░░░░░░░░░░░░░░░░   27.85 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 6 hrs 18 mins (51.3%)
+⏱ AI Coding Time: 6 hrs 18 mins (52.78%)
 
 ✍️ 12 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
@@ -97,5 +97,5 @@ Jupyter Notebook         1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 27/12/2026 03:34:09 UTC
+ Last Updated on 28/12/2026 03:58:14 UTC
 <!--END_SECTION:waka-->
