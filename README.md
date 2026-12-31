@@ -26,9 +26,9 @@
 ![](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=MongoDB&logoColor=fff)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C594%20hrs%204%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C600%20hrs%2033%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-153%20hrs%205%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-154%20hrs%2047%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -36,36 +36,36 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Python                   3 hrs 52 mins       █████████░░░░░░░░░░░░░░░░   35.42 % 
-Bash                     3 hrs               ███████░░░░░░░░░░░░░░░░░░   27.50 % 
-Other                    1 hr 59 mins        █████░░░░░░░░░░░░░░░░░░░░   18.23 % 
-TOML                     1 hr 50 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.80 % 
-YAML                     12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.98 % 
+Python                   5 hrs 41 mins       ██████████░░░░░░░░░░░░░░░   38.67 % 
+Bash                     4 hrs 14 mins       ███████░░░░░░░░░░░░░░░░░░   28.83 % 
+Other                    2 hrs 14 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.22 % 
+TOML                     2 hrs 5 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.27 % 
+YAML                     25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.92 % 
 
 🔥 Editors: 
-Cursor                   4 hrs 43 mins       ███████████░░░░░░░░░░░░░░   43.13 % 
-Chrome                   4 hrs 24 mins       ██████████░░░░░░░░░░░░░░░   40.19 % 
-VS Code                  1 hr 42 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.57 % 
-Copilot CLI              7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.12 % 
+Chrome                   8 hrs 13 mins       ██████████████░░░░░░░░░░░   55.88 % 
+Cursor                   3 hrs 50 mins       ███████░░░░░░░░░░░░░░░░░░   26.17 % 
+VS Code                  2 hrs 31 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.12 % 
+Copilot CLI              7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.83 % 
 
 🐱‍💻 Projects: 
-PRIVATE PROJECT          6 hrs 18 mins       ██████████████░░░░░░░░░░░   57.64 % 
-nonebot2                 2 hrs 43 mins       ██████░░░░░░░░░░░░░░░░░░░   24.93 % 
-githubkit                41 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.31 % 
-adapter-onebot           40 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.21 % 
-adapter-github           8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.29 % 
+githubkit                5 hrs 39 mins       ██████████░░░░░░░░░░░░░░░   38.52 % 
+PRIVATE PROJECT          5 hrs 9 mins        █████████░░░░░░░░░░░░░░░░   35.09 % 
+nonebot2                 2 hrs 37 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.84 % 
+adapter-onebot           40 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.62 % 
+adapter-github           8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.96 % 
 
 💻 Operating System: 
-Linux                    6 hrs 32 mins       ███████████████░░░░░░░░░░   59.77 % 
-Mac                      4 hrs 24 mins       ██████████░░░░░░░░░░░░░░░   40.23 % 
+Mac                      8 hrs 13 mins       ██████████████░░░░░░░░░░░   55.91 % 
+Linux                    6 hrs 29 mins       ███████████░░░░░░░░░░░░░░   44.09 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 4 hrs 53 mins (44.62%)
+⏱ AI Coding Time: 4 hrs (27.28%)
 
-✍️ 12 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 12 lines written by AI, 70 lines written by hand (14.63% AI-written)
 
 🔤 209,287 Input Tokens, 5,178 Output Tokens
 
@@ -76,10 +76,10 @@ Mac                      4 hrs 24 mins       ██████████░�
 Gemini                   12 lines            █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 100.0% of written lines came from AI
+🧑‍💻 Mostly Hands-On — 14.63% of written lines came from AI
 📝 Concise Prompter — average 89 characters per prompt
 🎯 One-Shot Prompter — average 1 prompts per session
-🔍 Hands-On Reviewer — 53.85% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 92.81% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -95,5 +95,5 @@ Jupyter Notebook         1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 30/12/2026 04:15:40 UTC
+ Last Updated on 31/12/2026 04:26:45 UTC
 <!--END_SECTION:waka-->
