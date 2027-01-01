@@ -26,9 +26,9 @@
 ![](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=MongoDB&logoColor=fff)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C600%20hrs%2033%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C600%20hrs%2052%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-154%20hrs%2047%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-155%20hrs%2010%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -36,34 +36,34 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Python                   5 hrs 41 mins       ██████████░░░░░░░░░░░░░░░   38.67 % 
-Bash                     4 hrs 14 mins       ███████░░░░░░░░░░░░░░░░░░   28.83 % 
-Other                    2 hrs 14 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.22 % 
-TOML                     2 hrs 5 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.27 % 
-YAML                     25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.92 % 
+Python                   5 hrs 13 mins       ██████████░░░░░░░░░░░░░░░   39.89 % 
+Bash                     3 hrs 6 mins        ██████░░░░░░░░░░░░░░░░░░░   23.73 % 
+Other                    2 hrs 21 mins       █████░░░░░░░░░░░░░░░░░░░░   18.05 % 
+TOML                     2 hrs 5 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.03 % 
+YAML                     17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.19 % 
 
 🔥 Editors: 
-Chrome                   8 hrs 13 mins       ██████████████░░░░░░░░░░░   55.88 % 
-Cursor                   3 hrs 50 mins       ███████░░░░░░░░░░░░░░░░░░   26.17 % 
-VS Code                  2 hrs 31 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.12 % 
-Copilot CLI              7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.83 % 
+Chrome                   7 hrs 22 mins       ██████████████░░░░░░░░░░░   56.35 % 
+Cursor                   3 hrs 29 mins       ███████░░░░░░░░░░░░░░░░░░   26.74 % 
+VS Code                  2 hrs 5 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.98 % 
+Copilot CLI              7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.93 % 
 
 🐱‍💻 Projects: 
-githubkit                5 hrs 39 mins       ██████████░░░░░░░░░░░░░░░   38.52 % 
-PRIVATE PROJECT          5 hrs 9 mins        █████████░░░░░░░░░░░░░░░░   35.09 % 
-nonebot2                 2 hrs 37 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.84 % 
-adapter-onebot           40 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.62 % 
-adapter-github           8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.96 % 
+githubkit                5 hrs 2 mins        ██████████░░░░░░░░░░░░░░░   38.47 % 
+PRIVATE PROJECT          4 hrs 20 mins       ████████░░░░░░░░░░░░░░░░░   33.24 % 
+nonebot2                 2 hrs 37 mins       █████░░░░░░░░░░░░░░░░░░░░   20.05 % 
+adapter-onebot           38 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.92 % 
+adapter-qq               7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.01 % 
 
 💻 Operating System: 
-Mac                      8 hrs 13 mins       ██████████████░░░░░░░░░░░   55.91 % 
-Linux                    6 hrs 29 mins       ███████████░░░░░░░░░░░░░░   44.09 % 
+Mac                      7 hrs 22 mins       ██████████████░░░░░░░░░░░   56.39 % 
+Linux                    5 hrs 42 mins       ███████████░░░░░░░░░░░░░░   43.61 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 4 hrs (27.28%)
+⏱ AI Coding Time: 3 hrs 39 mins (27.98%)
 
 ✍️ 12 lines written by AI, 70 lines written by hand (14.63% AI-written)
 
@@ -95,5 +95,5 @@ Jupyter Notebook         1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 31/12/2026 04:26:45 UTC
+ Last Updated on 01/01/2027 04:43:40 UTC
 <!--END_SECTION:waka-->
