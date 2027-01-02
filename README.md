@@ -36,50 +36,47 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Python                   5 hrs 13 mins       ██████████░░░░░░░░░░░░░░░   39.89 % 
-Bash                     3 hrs 6 mins        ██████░░░░░░░░░░░░░░░░░░░   23.73 % 
-Other                    2 hrs 21 mins       █████░░░░░░░░░░░░░░░░░░░░   18.05 % 
-TOML                     2 hrs 5 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.03 % 
-YAML                     17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.19 % 
+Python                   3 hrs 58 mins       █████████░░░░░░░░░░░░░░░░   36.05 % 
+Bash                     2 hrs 49 mins       ██████░░░░░░░░░░░░░░░░░░░   25.68 % 
+Other                    2 hrs 18 mins       █████░░░░░░░░░░░░░░░░░░░░   20.93 % 
+TOML                     1 hr 41 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.34 % 
+YAML                     12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.94 % 
 
 🔥 Editors: 
-Chrome                   7 hrs 22 mins       ██████████████░░░░░░░░░░░   56.35 % 
-Cursor                   3 hrs 29 mins       ███████░░░░░░░░░░░░░░░░░░   26.74 % 
-VS Code                  2 hrs 5 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.98 % 
-Copilot CLI              7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.93 % 
+Chrome                   6 hrs 24 mins       ███████████████░░░░░░░░░░   58.19 % 
+Cursor                   3 hrs 14 mins       ███████░░░░░░░░░░░░░░░░░░   29.44 % 
+VS Code                  1 hr 21 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.37 % 
 
 🐱‍💻 Projects: 
-githubkit                5 hrs 2 mins        ██████████░░░░░░░░░░░░░░░   38.47 % 
-PRIVATE PROJECT          4 hrs 20 mins       ████████░░░░░░░░░░░░░░░░░   33.24 % 
-nonebot2                 2 hrs 37 mins       █████░░░░░░░░░░░░░░░░░░░░   20.05 % 
-adapter-onebot           38 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.92 % 
-adapter-qq               7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.01 % 
+githubkit                5 hrs 1 min         ███████████░░░░░░░░░░░░░░   45.69 % 
+PRIVATE PROJECT          3 hrs 46 mins       █████████░░░░░░░░░░░░░░░░   34.27 % 
+nonebot2                 1 hr 21 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.37 % 
+adapter-onebot           27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.12 % 
+adapter-qq               7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.20 % 
 
 💻 Operating System: 
-Mac                      7 hrs 22 mins       ██████████████░░░░░░░░░░░   56.39 % 
-Linux                    5 hrs 42 mins       ███████████░░░░░░░░░░░░░░   43.61 % 
+Mac                      6 hrs 24 mins       ███████████████░░░░░░░░░░   58.23 % 
+Linux                    4 hrs 35 mins       ██████████░░░░░░░░░░░░░░░   41.77 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 39 mins (27.98%)
+⏱ AI Coding Time: 3 hrs 14 mins (29.44%)
 
-✍️ 12 lines written by AI, 70 lines written by hand (14.63% AI-written)
+✍️ 0 lines written by AI, 70 lines written by hand (0.0% AI-written)
 
-🔤 209,287 Input Tokens, 5,178 Output Tokens
+🔤 0 Input Tokens, 0 Output Tokens
 
-💵 $0.44 Estimated AI Cost This Week
+💵 $0.00 Estimated AI Cost This Week
 
-🧠 2 AI Sessions, 2 AI Prompts
-
-Gemini                   12 lines            █████████████████████████   100.00 % 
+🧠 1 AI Sessions, 0 AI Prompts
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 14.63% of written lines came from AI
-📝 Concise Prompter — average 89 characters per prompt
-🎯 One-Shot Prompter — average 1 prompts per session
-🔍 Hands-On Reviewer — 92.81% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
+📝 Concise Prompter — average 0 characters per prompt
+🎯 One-Shot Prompter — average 0 prompts per session
+🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -95,5 +92,5 @@ Jupyter Notebook         1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 01/01/2027 04:43:40 UTC
+ Last Updated on 02/01/2027 04:09:37 UTC
 <!--END_SECTION:waka-->
